@@ -51,3 +51,7 @@ file=open("data.txt" ,"w")
 s=file.write("chor jeha")
 print(s)
 file.close()
+
+import os
+os.remove("data.txt")
+
